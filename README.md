@@ -19,12 +19,17 @@ amacıyla geliştirilmiştir.
 - Python
 - Streamlit
 
-## 🚀 Kurulum
+## 🚀 Nasıl Çalıştırılır?
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+Depodaki app.py dosyasını açın.
+
+Kodun tamamını kopyalayın.
+
+Streamlit Playground sayfasını açın.
+
+Kopyaladığınız kodu Playground'a yapıştırın.
+
+Uygulamayı çalıştırın.
 
 ## 👨‍💻 Geliştirici
 
